@@ -30,6 +30,9 @@ Data is fact -- cannot be copyrighted but your presentation/intepretation of dat
 https://ardc.edu.au/resources/aboutdata/fair-data/fair-self-assessment-tool/
 
 Anyone I can go to in the dept to ask about data management plan? Potential people: people who handle surveys probably 
+Reference from data coop at U of A
+https://data.library.arizona.edu/data-management
+
 
 
 
