@@ -27,5 +27,8 @@ In library science, there are standards in how to input data elements in informa
 Creative commons: some example of space for data(?)
 Data is fact -- cannot be copyrighted but your presentation/intepretation of data can be copyrighted. 
 
+https://ardc.edu.au/resources/aboutdata/fair-data/fair-self-assessment-tool/
+
+
 
 
