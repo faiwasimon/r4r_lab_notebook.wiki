@@ -1,6 +1,7 @@
 ## Some interesting things to further explore from past 4 lectures:
 
 **1.) Clone vs Fork in github**
+
 How to Clone:
 - open terminal
 - type "git clone"
@@ -15,6 +16,7 @@ Some resources from Heidi and Greg:
 - https://github.com/ua-data7/Trainings/wiki/Introduction-to-Github-Wikis
 
 **2.) FAIR data** (from Sep 6, 2022)
+
 (go-fair.org/fair-principles)
 
 FAIR = set of principles to ensure that data are shared in a way that enables and enhances reuse by humans and machine
@@ -33,7 +35,9 @@ https://ardc.edu.au/resources/aboutdata/fair-data/fair-self-assessment-tool/
 _Some reflection:_ what does FAIR look like for social sciences/political science research? Is there anyone I can go to in the dept to ask about their data management plan? Potential people: people who handle surveys probably 
 
 Reference from data coop at U of A
+
 https://data.library.arizona.edu/data-management
+
 https://data.library.arizona.edu/data-management/data-management-plans/dmptool
 
 **3.) some thoughts from Lydia's talk**
