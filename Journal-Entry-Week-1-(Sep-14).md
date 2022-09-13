@@ -35,8 +35,8 @@ https://ardc.edu.au/resources/aboutdata/fair-data/fair-self-assessment-tool/
 _Some reflection:_ what does FAIR look like for social sciences/political science research? Is there anyone I can go to in the dept to ask about their data management plan? Potential people: people who handle surveys probably 
 
 Reference from data coop at U of A
-https://data.library.arizona.edu/data-management
-https://data.library.arizona.edu/data-management/data-management-plans/dmptool
+- https://data.library.arizona.edu/data-management
+- https://data.library.arizona.edu/data-management/data-management-plans/dmptool
 
 **3.) some thoughts from Lydia's talk**
 
