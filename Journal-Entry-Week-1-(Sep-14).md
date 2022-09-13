@@ -25,20 +25,21 @@ go-fair.org/fair-principles
 
 Example of standards for interoperability:
 In library science, there are standards in how to input data elements in information space -- say in books, one can say we should have name of authors, year, genre, etc and standardize how we put data in (like first name and last name of first author, formatting of date, etc) --- make it very machine readable
--- mini reflection: in political science, do we have this? I can think of: how PET scholars are trying to build data set for PET and they always emphasize on the format. Anything else?
+
+_Mini reflection:_ in political science, do we have this? I can think of: how PET scholars are trying to build data set for PET and they always emphasize on the format. Anything else?
 
 Some example of space for data: creative commons 
 Data is fact -- cannot be copyrighted but your presentation/interpretation of data can be copyrighted. 
 
 https://ardc.edu.au/resources/aboutdata/fair-data/fair-self-assessment-tool/
 
-_Some reflection:_ what does FAIR look like for social sciences/political science research? Is there anyone I can go to in the dept to ask about their data management plan? Potential people: people who handle surveys probably 
+_Some more reflection:_ what does FAIR look like for social sciences/political science research? Is there anyone I can go to in the dept to ask about their data management plan? Potential people: people who handle surveys probably 
 
 Reference from data coop at U of A
 - https://data.library.arizona.edu/data-management
 - https://data.library.arizona.edu/data-management/data-management-plans/dmptool
 
-**3.) some thoughts from Lydia's talk**
+**3.) Some notes/thoughts from Lydia's talk**
 
 Open science doesn’t usually emphasize accountability in indigenous research --> introducing CARE principles
 - Carroll, Stephanie Russo, et al. "The CARE principles for indigenous data governance." (2020). doi.org/10.5334/dsj-2020-043
