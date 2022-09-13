@@ -19,9 +19,9 @@ Some resources from Heidi and Greg:
 
 go-fair.org/fair-principles
 
-FAIR = set of principles to ensure that data are shared in a way that enables and enhances reuse by humans and machine
-FAIR = Findable, Accessible, Interoperable, Reusable 
-FAIR data = as open as possible, as closed as necessary
+- FAIR = set of principles to ensure that data are shared in a way that enables and enhances reuse by humans and machine
+- FAIR = Findable, Accessible, Interoperable, Reusable 
+- FAIR data = as open as possible, as closed as necessary
 
 Example of standards for interoperability:
 In library science, there are standards in how to input data elements in information space -- say in books, one can say we should have name of authors, year, genre, etc and standardize how we put data in (like first name and last name of first author, formatting of date, etc) --- make it very machine readable
