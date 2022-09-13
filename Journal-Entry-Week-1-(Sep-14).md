@@ -52,3 +52,7 @@ _Some reflection for social sciences/political science:_
 - FAIR and CARE might be something to be incorporated into the end-of-semester presentation, then start a discussion about these principles in the dept.
 
 - Lydia (or maybe one of our participants) also mentioned publishing in indigenous/studied populations' languages -- and I think this can be very easily adopted/applicable to my field, in addition to stating the researchers' willingness to collab with the community and/or actively looking for local scholars or experts to collaborate with.
+
+**4.) Misc.**
+- explore containers
+- backward compatibility
