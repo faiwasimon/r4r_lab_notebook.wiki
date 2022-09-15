@@ -22,4 +22,6 @@ https://lod-cloud.net/clouds/lod-cloud.svg -- cool but good luck navigating it l
 Open Science Pillars: Open Access Publications, Open Data, Open Methodology, Open Educational Resources, Open Sources Software, Open Peer Review
 
 A reflection: Open Science right now is more like.. science should be accessible to everyone but
-maybe a new version of Open Science can also reflect on who gets the access to education to get to make science in the first place 
+maybe a new version of Open Science can also reflect on who gets the access to education to get to make science in the first place -- which is not far of this current version.. like the open educational resource/ open data can lead to more capable people producing knowledge
+
+https://radiolab.org/episodes/40000-recipes-murder -- lol
