@@ -13,3 +13,10 @@ https://tyson-swetnam.github.io/awesome-open-science/
 
 when you publish research, it's accessible at anyone at no cost
 short-term idea: more funding to pay journals to have your publication being open access 
+Oh look: https://new.library.arizona.edu/about/awards/oa-fund
+
+do I still have access to CyVerse material after the course?
+
+https://lod-cloud.net/clouds/lod-cloud.svg -- cool but good luck navigating it lol
+
+Open Science Pillars: Open Access Publications, Open Data, Open Methodology, Open Educational Resources, Open Sources Software, Open Peer Review
