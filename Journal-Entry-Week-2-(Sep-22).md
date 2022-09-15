@@ -20,3 +20,6 @@ do I still have access to CyVerse material after the course?
 https://lod-cloud.net/clouds/lod-cloud.svg -- cool but good luck navigating it lol
 
 Open Science Pillars: Open Access Publications, Open Data, Open Methodology, Open Educational Resources, Open Sources Software, Open Peer Review
+
+A reflection: Open Science right now is more like.. science should be accessible to everyone but
+maybe a new version of Open Science can also reflect on who gets the access to education to get to make science in the first place 
