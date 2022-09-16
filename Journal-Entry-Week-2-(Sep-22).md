@@ -25,3 +25,11 @@ A reflection: Open Science right now is more like.. science should be accessible
 maybe a new version of Open Science can also reflect on who gets the access to education to get to make science in the first place -- which is not far of this current version.. like the open educational resource/ open data can lead to more capable people producing knowledge
 
 https://radiolab.org/episodes/40000-recipes-murder -- lol
+
+"Here are some prompts to help you get started with your lab notebooks, but feel free to use your lab notebook in the way that best suits you.
+Prompts:
+Brief overview of what you learned this week.
+How might the concepts you learned this week apply to your research now?
+How might you apply the concepts you learned this week in the future?
+What concepts could use more explanation/discussion?
+Free thought: anything else you feel is important for either the educator team or to yourself."
