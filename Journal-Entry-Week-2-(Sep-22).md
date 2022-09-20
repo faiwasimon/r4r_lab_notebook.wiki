@@ -16,6 +16,8 @@ _Open Science Pillars:_ Open Access Publications, Open Data, Open Methodology, O
 * Open Peer Review is interesting -- per Erika, some public health journals are cool in that you can request open peer review. In poli sci, do we have this? I only know of double-blind process but I can see how double-blind during the review process but open identities+comments after can keep both reviewers and authors more accountable and act as an incentive for reviewers to give more useful comments as well. 
 * More info on Open Peer Review https://open-science-training-handbook.github.io/Open-Science-Training-Handbook_EN/02OpenScienceBasics/08OpenPeerReviewMetricsAndEvaluation.html
 * Open Methodology -- (per Sep 20 session discussion) can post questions and methodology before so you don't just tinker with data until we get significant results, but where can we post/publish this? This seems like one of the more challenging pillars to implement, but maybe in terms of changing norms, not in terms of technical difficulties.
+* Communications with public -- inspired by Gift's comment: if our work is more technical, include in funding fees for people who are experts in science communication to help communicate with the public as well
+
 
 _Potential project for FOSS could be:_ creating website so I can just direct people to one place when I present to the dept 
 
