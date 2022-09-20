@@ -15,6 +15,7 @@ _Open Science Pillars:_ Open Access Publications, Open Data, Open Methodology, O
 * Oh look: https://new.library.arizona.edu/about/awards/oa-fund
 
 _Potential project for FOSS could be:_ creating website so I can just direct people to one place when I present to the dept 
+
 _Presentation idea:_ 
 * principles/conceptual (e.g. FAIR + CARE) -- not a lot is needed here I don't think. The field is leaning toward Open Science already. But having a place that people can go to for reference/resource that is more organized and more customized toward the field might be good. 
 * technical -- people are interested in containers -- want to present this -- seems relevant to the field with collaborators who use different softwares or version of softwares
