@@ -11,10 +11,8 @@ _Lecture notes and some cool resources:_
 
 _Open Science Pillars:_ Open Access Publications, Open Data, Open Methodology, Open Educational Resources, Open Sources Software, Open Peer Review
 * Open Access Publications: when you publish research, it's accessible at anyone at no cost
-***
- do we have funding to pay journals to have your publication being open access? 
-***  
-Oh look: https://new.library.arizona.edu/about/awards/oa-fund
+** do we have funding to pay journals to have your publication being open access? 
+** Oh look: https://new.library.arizona.edu/about/awards/oa-fund
 
 _Potential project for FOSS could be:_ creating website so I can just direct people to one place when I present to the dept 
 _Presentation idea:_ 
