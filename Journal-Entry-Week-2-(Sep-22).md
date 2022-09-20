@@ -17,6 +17,7 @@ _Open Science Pillars:_ Open Access Publications, Open Data, Open Methodology, O
 * More info on Open Peer Review https://open-science-training-handbook.github.io/Open-Science-Training-Handbook_EN/02OpenScienceBasics/08OpenPeerReviewMetricsAndEvaluation.html
 * Open Methodology -- (per Sep 20 session discussion) can post questions and methodology before so you don't just tinker with data until we get significant results, but where can we post/publish this? This seems like one of the more challenging pillars to implement, but maybe in terms of changing norms, not in terms of technical difficulties.
 * Communications with public -- inspired by Gift's comment: if our work is more technical, include in funding fees for people who are experts in science communication to help communicate with the public as well
+* Is there a way (or are there existing ways) we can get people credits for publishing methodology or some data along the way? This might give people more incentives for Open Methodology + Open Data and not having to wait to increase your h-index for example.
 
 
 _Potential project for FOSS could be:_ creating website so I can just direct people to one place when I present to the dept 
