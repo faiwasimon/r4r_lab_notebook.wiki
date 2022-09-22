@@ -2,6 +2,13 @@ Some lecture notes and cool resources:
 https://cyverse-learning-materials.github.io/foss/02_project_management/#self-assessment
 https://learning.cyverse.org/what_is_cyverse/
 https://hackmd.io/HsUDZxriT2SFBuCyok1k3A
+https://zenodo.org/record/3839120#.YyzkT3bMJnI --> example of governance document
 
 Homework assignment:
 https://cyverse-learning-materials.github.io/cyverse_mooc/
+
+Project Governance: 
+The example seems like it would be good for projects that are ongoing or with many collaborators from different areas but I can also see why in a project with just 3 people, having a checklist for project governance/management is important.
+
+some checklist
+![image](https://user-images.githubusercontent.com/70337534/191866364-69917e46-4b3c-40a3-ad75-13292e677456.png)
