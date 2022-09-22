@@ -7,7 +7,7 @@ _Lecture notes and some cool resources:_
 * https://www.unesco.org/en/natural-sciences/open-science
 * https://tyson-swetnam.github.io/awesome-open-science/
 * https://lod-cloud.net/clouds/lod-cloud.svg
-* https://radiolab.org/episodes/40000-recipes-murder -- lol
+* https://radiolab.org/episodes/40000-recipes-murder
 
 _Open Science Pillars:_ Open Access Publications, Open Data, Open Methodology, Open Educational Resources, Open Sources Software, Open Peer Review
 * Open Access Publications: when you publish research, it's accessible at anyone at no cost
