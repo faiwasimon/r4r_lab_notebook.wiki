@@ -12,3 +12,9 @@ The example seems like it would be good for projects that are ongoing or with ma
 
 Some checklist from https://cyverse-learning-materials.github.io/foss/02_project_management/#data-organization
 ![image](https://user-images.githubusercontent.com/70337534/191866364-69917e46-4b3c-40a3-ad75-13292e677456.png)
+but also the process of working with conflict, meeting format, role for people, etc.
+there's a software called stand up?
+
+Is there some training? Yes.
+![image](https://user-images.githubusercontent.com/70337534/191867190-ec59dd1e-1a1c-4872-be5e-c19c8ca4286b.png)
+U of A resource: https://ce.arizona.edu/classes/fundamentals-project-management-pmp-exam-prep
