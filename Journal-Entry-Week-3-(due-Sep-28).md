@@ -3,6 +3,7 @@ Some lecture notes and cool resources:
 * https://learning.cyverse.org/what_is_cyverse/
 * https://hackmd.io/HsUDZxriT2SFBuCyok1k3A
 * https://zenodo.org/record/3839120#.YyzkT3bMJnI --> example of governance document
+* https://github.com/benmarwick/rrtools --> Tools for Writing Reproducible Research in R; very cool
 
 Homework assignment:
 https://cyverse-learning-materials.github.io/cyverse_mooc/
