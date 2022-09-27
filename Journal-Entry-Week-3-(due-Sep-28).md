@@ -4,6 +4,8 @@ Some lecture notes and cool resources:
 * https://hackmd.io/HsUDZxriT2SFBuCyok1k3A
 * https://zenodo.org/record/3839120#.YyzkT3bMJnI --> example of governance document
 * https://github.com/benmarwick/rrtools --> Tools for Writing Reproducible Research in R; very cool
+* https://www.researchobject.org/overview/
+* https://www.nature.com/articles/nature.2015.17567 -- lol but also cool, physics paper with 5000+ authors
 
 Homework assignment:
 https://cyverse-learning-materials.github.io/cyverse_mooc/
