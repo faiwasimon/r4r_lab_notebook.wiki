@@ -7,8 +7,10 @@ Some lecture notes and cool resources:
 * https://www.researchobject.org/overview/
 * https://www.nature.com/articles/nature.2015.17567 -- lol but also cool, physics paper with 5000+ authors
 
-Homework assignment:
-https://cyverse-learning-materials.github.io/cyverse_mooc/
+Homework assignment + other to-do things:
+* https://cyverse-learning-materials.github.io/cyverse_mooc/
+* https://datascience.arizona.edu/events/data-science-drop-hours
+* linking docker hub to github -- all online, can't do desktop version
 
 Project Governance: 
 The example seems like it would be good for projects that are ongoing or with many collaborators from different areas but I can also see why in a project with just 3 people, having a checklist for project governance/management is important.
