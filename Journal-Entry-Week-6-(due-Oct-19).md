@@ -50,5 +50,14 @@ copy
 move mars.txt from above (..) to here (.)
 
 ![image](https://user-images.githubusercontent.com/70337534/195731570-bf076ef5-a2a4-4476-ad6c-31995cf39562.png)
+this is when we pushed mars.txt to github i think
+ah yes
+![image](https://user-images.githubusercontent.com/70337534/195731786-0264ec29-2cf9-4680-af73-e9dba9a7b7ea.png)
 
+![image](https://user-images.githubusercontent.com/70337534/195731987-59e37b50-4233-449f-98bd-2378410ed571.png)
 
+git status
+git pull
+git add
+git commit
+git push
