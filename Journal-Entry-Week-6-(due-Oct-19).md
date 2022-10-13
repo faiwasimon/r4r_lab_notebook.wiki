@@ -29,6 +29,26 @@ https://swcarpentry.github.io/git-novice/03-create/index.html
 ![image](https://user-images.githubusercontent.com/70337534/195727525-c1c55688-6f8a-48af-b0d9-24225132dbff.png)
 --- tells you on this time, this person commit this file
 
+https://nano-editor.org/dist/latest/nano.html
+* cd .
+* cd ..
+* cd planets/
 
+![image](https://user-images.githubusercontent.com/70337534/195728827-b707ea25-9222-4e6c-a253-edbfee0b7568.png)
+
+![image](https://user-images.githubusercontent.com/70337534/195729117-90f049ba-6d62-4c6f-a10a-b3805312cb99.png)
+
+go to your repositories on github
+- add a new one, can see commit 
+![image](https://user-images.githubusercontent.com/70337534/195730374-075ff8db-9732-46d8-bd73-32ce7dd8b9b9.png)
+
+copy 
+![image](https://user-images.githubusercontent.com/70337534/195730751-e7ce3c3b-2339-4cac-b8a5-8e6a058757a3.png)
+
+![image](https://user-images.githubusercontent.com/70337534/195731197-df01ab86-2fae-4da8-aa31-7b5b784785d1.png)
+
+move mars.txt from above (..) to here (.)
+
+![image](https://user-images.githubusercontent.com/70337534/195731570-bf076ef5-a2a4-4476-ad6c-31995cf39562.png)
 
 
