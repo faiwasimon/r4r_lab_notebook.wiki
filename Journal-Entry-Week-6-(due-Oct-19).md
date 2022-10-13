@@ -14,13 +14,20 @@ which git -- also helps with something
 
 https://swcarpentry.github.io/git-novice/02-setup/index.html
 * what we did so far-- create git folder (to track changes) using these two credentials (which will be connected to github later on)
-* I did username = wasimon, email = tosurata@gmail.com btw -- not sure if they have to be the same as github's
+* btw I did username = wasimon, email = tosurata@gmail.com btw -- not sure if they have to be the same as github's
 
 https://swcarpentry.github.io/git-novice/03-create/index.html
 * nano mars.txt
 * ^o to save 
 * enter
 * ^ x to enter
+
+* git add mars.txt
+* git status
+* git commit -m "created mars.txt"
+![image](https://user-images.githubusercontent.com/70337534/195727408-649bade6-d5ad-44f5-8ded-b569fcbcd1f8.png)
+![image](https://user-images.githubusercontent.com/70337534/195727525-c1c55688-6f8a-48af-b0d9-24225132dbff.png)
+--- tells you on this time, this person commit this file
 
 
 
