@@ -16,6 +16,7 @@ https://swcarpentry.github.io/git-novice/02-setup/index.html
 * what we did so far-- create git folder (to track changes) using these two credentials (which will be connected to github later on)
 * btw I did username = wasimon, email = tosurata@gmail.com btw -- not sure if they have to be the same as github's
 
+
 https://swcarpentry.github.io/git-novice/03-create/index.html
 * nano mars.txt
 * ^o to save 
@@ -61,3 +62,7 @@ git pull
 git add
 git commit
 git push
+
+tina: An explanation of the diff between Git and GitHub from someone in the AM session:  git is the software that does the version control on your computer; GitHub is a service that hosts central repository
+
+Question: what if I edit mars.txt on github. how do i merge the two (git and github) versions?
