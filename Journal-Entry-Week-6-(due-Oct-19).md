@@ -67,3 +67,5 @@ tina: An explanation of the diff between Git and GitHub from someone in the AM s
 
 Question: what if I edit mars.txt on github. how do i merge the two (git and github) versions?
 also, do I just leave git??
+
+Template for site from Gift+Greg https://academicpages.github.io
