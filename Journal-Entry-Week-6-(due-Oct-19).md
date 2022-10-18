@@ -69,3 +69,5 @@ Question: what if I edit mars.txt on github. how do i merge the two (git and git
 also, do I just leave git??
 
 Template for site from Gift+Greg https://academicpages.github.io
+https://gregtchism.netlify.app/
+
