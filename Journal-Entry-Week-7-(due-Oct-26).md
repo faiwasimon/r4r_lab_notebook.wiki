@@ -3,8 +3,7 @@ Go through these resources provided by Greg:
 * https://academicpages.github.io/
 * https://jekyllthemes.io/free
 
-(( 
-_Additional resources for lab website pages:_
+((_Additional resources for lab website pages:_
 * https://greenelab.github.io/lab-website-template/ (My personal favorite)
 * https://fraserlab.com/2020/05/03/Clone-this-website/
 * https://www.allanlab.org/aboutwebsite.html
