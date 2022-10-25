@@ -16,4 +16,4 @@ Go through these resources provided by Greg:
 Learn containers enough to write a tutorial that a typical grad student in the department/lab would understand. Put that on the website.
 
 ### Long term goal:
-Have a website that is easy to navigate for papers, codes, data repositories, syllabi, learning materials, etc 
+Have a website that is easy to navigate for papers, codes, data repositories, syllabi, learning materials, statement of research/principles, etc 
