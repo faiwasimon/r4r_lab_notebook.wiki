@@ -19,3 +19,6 @@ Learn containers enough to write a tutorial that a typical grad student in the d
 
 ### Long term goal:
 Have a website that is easy to navigate for papers, codes, data repositories, syllabi, learning materials, statement of research/principles, etc 
+
+Random notes:
+* good lab website example https://lippmannlab.github.io/Lippmann-Lab-Onboarding/
