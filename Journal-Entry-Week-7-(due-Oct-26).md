@@ -21,6 +21,7 @@ Learn containers enough to write a tutorial that a typical grad student in the d
 Have a website that is easy to navigate for papers, codes, data repositories, syllabi, learning materials, statement of research/principles, etc 
 
 ===============================================================================================
+
 Random notes:
 * example of on-boarding page https://lippmannlab.github.io/Lippmann-Lab-Onboarding/
 * https://the-turing-way.netlify.app/welcome -- this is done with jupyter notebook
