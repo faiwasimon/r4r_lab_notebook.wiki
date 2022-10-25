@@ -1,7 +1,10 @@
 ### This week challenge:
 _Go through these resources provided by Greg:_
+
 https://academicpages.github.io/
+
 https://jekyllthemes.io/free
+
 (( 
 _Additional resources for lab website pages:_
 https://greenelab.github.io/lab-website-template/ (My personal favorite)
