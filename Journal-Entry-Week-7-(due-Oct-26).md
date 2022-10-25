@@ -1,4 +1,4 @@
-### This week challenge:
+### This week's challenge:
 Go through these resources provided by Greg:
 * https://academicpages.github.io/
 * https://jekyllthemes.io/free
